@@ -1,0 +1,15 @@
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# NASA Dataset (too large for GitHub)
+Dataset/IMS/
+
+# Trained models
+models/
+
+# Log files
+*.log
